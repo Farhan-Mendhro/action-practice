@@ -1,10 +1,19 @@
-name: my first ci
+name: step types
 
-on: workflow_dispatch
+on: push
 
 jobs:
-  first-job:
+  hello-in-bash:
     runs-on: ubuntu-24.04
     steps:
-      - name: sharky hello
-        run: echo "my first github action pipeline"
+      - run: echo "hello world"
+
+  hello-in-python:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: print("hello-world")
+
+  hello-in-javascript:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: console.log("hello-world")
