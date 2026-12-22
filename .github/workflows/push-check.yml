@@ -1,0 +1,11 @@
+name: push-check
+
+on: push
+
+jobs:
+  check-push:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Confirm push
+        run: echo "ALMIGHTY PUSH!!!!"
