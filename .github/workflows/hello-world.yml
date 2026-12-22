@@ -1,0 +1,11 @@
+name: hello-world
+
+on: workflow_dispatch
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: say-hello
+        run: echo "HELLO SHARKIESS KEBAB TIMEE!!!!!!"
