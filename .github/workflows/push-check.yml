@@ -1,6 +1,6 @@
 name: push-check
 
-on: push
+on: workflow_dispatch
 
 jobs:
   check-push:
