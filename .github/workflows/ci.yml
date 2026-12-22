@@ -1,0 +1,10 @@
+name: my first ci
+
+on: workflow_dispatch
+
+jobs:
+  first-job:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: sharky hello
+        run: echo "my first github action pipeline"
