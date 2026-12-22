@@ -1,0 +1,14 @@
+name: manual-check
+
+on: workflow_dispatch
+
+jobs:
+  check-message:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: First message
+        run: echo "starting my workflow"
+
+      - name: Second message
+        run: echo "2nd step of workflow initiated"
