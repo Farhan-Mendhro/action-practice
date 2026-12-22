@@ -1,11 +1,14 @@
-name: push-check
+name: push verification
 
-on: workflow_dispatch
+on: push
 
 jobs:
-  check-push:
+  verify:
     runs-on: ubuntu-24.04
 
     steps:
-      - name: Confirm push
-        run: echo "ALMIGHTY PUSH!!!!"
+      - name: check repo
+        run: echo "checking repository"
+
+      - name: push success
+        run: echo "push successful!!!"
