@@ -1,6 +1,6 @@
 name: step types
 
-on: push
+on: workflow_dispatch
 
 jobs:
   hello-in-bash:
