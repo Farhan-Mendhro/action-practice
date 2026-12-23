@@ -1,0 +1,22 @@
+name: Application Preflight
+
+on: workflow_dispatch
+
+jobs:
+  runner-check:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: run command
+        run: pwd
+
+      - name: check git version
+        run: git --version
+
+  container-check:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: run command
+        run: docker --version
+
+      - name: run command
+        run: docker compose version
